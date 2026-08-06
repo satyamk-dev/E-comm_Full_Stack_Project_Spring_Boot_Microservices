@@ -1,0 +1,9 @@
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\controller\PaymentController.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\dto\OrderEvent.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\dto\PaymentEvent.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\entity\PaymentTransaction.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\messaging\OrderEventConsumer.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\messaging\RabbitMQConfig.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\PaymentServiceApplication.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\repository\PaymentRepository.java
+C:\projects\JD\backend\payment-service\src\main\java\com\example\payment_service\service\PaymentService.java
