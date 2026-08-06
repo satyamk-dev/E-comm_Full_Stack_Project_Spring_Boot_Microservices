@@ -1,0 +1,12 @@
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\controller\UserController.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\dto\AuthResponse.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\dto\LoginRequest.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\dto\RegisterRequest.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\dto\SendOtpRequest.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\dto\UserResponse.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\entity\User.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\exception\GlobalExceptionHandler.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\repository\UserRepository.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\service\UserService.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\service\UserServiceImpl.java
+C:\projects\JD\backend\user-service\src\main\java\com\example\user_service\UserServiceApplication.java
